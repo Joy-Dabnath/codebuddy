@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBuddy</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="https://www.codebuddy.com/" class="nav-logo">
+    <img src="assets/logo.png" alt="CodeBuddy" class="logo-img">
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li class="dropdown">
+      <button class="dropdown-toggle" onclick="toggleDropdown(this)">Solutions <i class="fa-solid fa-chevron-down"></i></button>
+      <ul class="dropdown-menu dropdown-menu--cards">
+        <li>
+          <a href="https://www.codebuddy.com/services/leadership" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-users"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">People</span>
+              <span class="dropdown-card-desc">Hire and manage top engineering talent</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/services/finance" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-sack-dollar"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Financial Management</span>
+              <span class="dropdown-card-desc">Budgeting and cost control for dev projects</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/services/growth" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-bullhorn"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Sales &amp; Marketing</span>
+              <span class="dropdown-card-desc">Tools to grow pipeline and revenue</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/services/operations" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-gears"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Operations</span>
+              <span class="dropdown-card-desc">Streamline delivery and workflows</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <button class="dropdown-toggle" onclick="toggleDropdown(this)">Resources <i class="fa-solid fa-chevron-down"></i></button>
+      <ul class="dropdown-menu dropdown-menu--cards">
+        <li>
+          <a href="https://www.codebuddy.com/blog" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-rectangle-list"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Blog</span>
+              <span class="dropdown-card-desc">News, tips, and product updates</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/library" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-layer-group"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Library</span>
+              <span class="dropdown-card-desc">Guides and reference material</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/partners" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-link"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Partners</span>
+              <span class="dropdown-card-desc">Our network of trusted partners</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.youtube.com/@CodeBuddyTV" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-brands fa-youtube"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">YouTube</span>
+              <span class="dropdown-card-desc">Video walkthroughs and demos</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.codebuddy.com/refer-a-business" class="dropdown-card">
+            <span class="dropdown-card-icon"><i class="fa-solid fa-address-card"></i></span>
+            <span class="dropdown-card-text">
+              <span class="dropdown-card-title">Refer a Business</span>
+              <span class="dropdown-card-desc">Earn rewards for referrals</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <button class="dropdown-toggle" onclick="toggleDropdown(this)">Language <i class="fa-solid fa-chevron-down"></i></button>
+      <ul class="dropdown-menu dropdown-menu--simple">
+        <li><a href="https://www.codebuddy.com/"><i class="fa-solid fa-globe"></i>English</a></li>
+        <li><a href="https://www.codebuddy.com/es"><i class="fa-solid fa-language"></i>Spanish</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <div class="nav-buttons">
+    <button class="btn-studio">CodeBuddy Studio</button>
+    <button class="btn-meeting">CodeBuddy Solutions</button>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<section class="hero" id="hero">
+
+  <!-- 1A. Aurora light -->
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora-blob a1"></div>
+    <div class="aurora-blob a2"></div>
+    <div class="aurora-blob a3"></div>
+  </div>
+
+  <!-- Background grid -->
+  <div class="hero-bg-grid"></div>
+
+  <!-- 1B. Radial spotlight behind title -->
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <!-- 1C. Noise texture -->
+  <div class="hero-noise" aria-hidden="true"></div>
+
+  <!-- Mouse-follow glow -->
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+  <!-- 2. Animated glow lines (data-flow) -->
+  <svg class="glow-lines" viewBox="0 0 1400 800" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#2563EB"/>
+        <stop offset="50%" stop-color="#22D3EE"/>
+        <stop offset="100%" stop-color="#8B5CF6"/>
+      </linearGradient>
+      <filter id="lineGlow" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="4" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+    <path class="glow-path" d="M -50 620 C 250 550, 450 700, 750 580 S 1250 500, 1450 560" filter="url(#lineGlow)"/>
+    <path class="glow-path" d="M -50 180 C 300 260, 500 90, 800 200 S 1200 300, 1450 220" filter="url(#lineGlow)"/>
+  </svg>
+
+  <div class="floating-circle fc1"></div>
+  <div class="floating-circle fc2"></div>
+  <div class="floating-circle fc3"></div>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <div class="glow-orb blue" style="width:400px;height:400px;top:8%;right:22%;"></div>
+  <div class="glow-orb cyan" style="width:320px;height:320px;bottom:16%;left:8%;"></div>
+  <div class="glow-orb blue" style="width:220px;height:220px;top:32%;left:38%;"></div>
+
+  <!-- 3. Floating icons, left edge -->
+  <div class="edge-icons" aria-hidden="true">
+    <div class="edge-icon ei1"><i class="fa-solid fa-cloud"></i></div>
+    <div class="edge-icon ei2"><i class="fa-solid fa-code"></i></div>
+    <div class="edge-icon ei3"><i class="fa-solid fa-microchip"></i></div>
+    <div class="edge-icon ei4"><i class="fa-solid fa-database"></i></div>
+    <div class="edge-icon ei5"><i class="fa-solid fa-shield-halved"></i></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="tagline animate-in delay-1">
+        <span class="tagline-dot"></span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        Your Ideas. Our Platform. Limitless Solutions.
+      </div>
+
+      <h1 class="hero-title animate-in delay-2">
+        Breaking Down<br>Barriers to<br><span class="highlight">Software Development</span>
+      </h1>
+
+      <p class="hero-desc animate-in delay-3">
+        You've got the ideas and the business expertise. We provide the blank canvas, development tools, and professional software engineers to help you build easier, faster, less expensive, and more reliable software.
+      </p>
+
+      <div class="hero-buttons animate-in delay-4">
+        <button class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          <span>Schedule a Meeting</span>
+          <i class="fa-solid fa-arrow-right btn-arrow"></i>
+        </button>
+        <button class="btn-secondary">
+          <span>Explore Solutions</span>
+          <i class="fa-solid fa-arrow-right btn-arrow"></i>
+        </button>
+      </div>
+
+      <!-- Trust indicators -->
+      <div class="trust-row animate-in delay-5">
+        <div class="trust-stars">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <span>Trusted by 500+ Businesses</span>
+        </div>
+        <div class="trust-badges">
+          <span><i class="fa-solid fa-certificate"></i> ISO Certified</span>
+          <span><i class="fa-solid fa-shield-halved"></i> GDPR</span>
+          <span><i class="fa-solid fa-headset"></i> 24/7 Support</span>
+        </div>
+      </div>
+
+      <div class="hero-features animate-in delay-6">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div class="feature-text">Faster<span>Time to Market</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v12"/></svg>
+          </div>
+          <div class="feature-text">Lower<span>Development Cost</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="feature-text">More Reliable<span>Software</span></div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16l4-8 4 4 4-6"/></svg>
+          </div>
+          <div class="feature-text">Scalable<span>for Your Growth</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right animate-in delay-4">
+      <div class="video-glow-left"></div>
+      <div class="video-glow-right"></div>
+
+      <!-- Decorative rotating rings -->
+      <div class="deco-ring ring1"></div>
+      <div class="deco-ring ring2"></div>
+      <div class="deco-ring ring3"></div>
+
+      <div class="hero-video-wrap">
+        <div class="hero-video-container">
+          <div class="mac-dots"><span></span><span></span><span></span></div>
+          <video autoplay muted loop playsinline preload="auto">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Floating glass stat cards -->
+        <div class="stat-card sc1">
+          <div class="stat-value">99.9%</div>
+          <div class="stat-label">Uptime</div>
+        </div>
+        <div class="stat-card sc2">
+          <div class="stat-value">500+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-card sc3">
+          <i class="fa-solid fa-bolt"></i>
+          <span>AI Powered</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+  </div>
+
+  <!-- Section divider -->
+  <svg class="section-divider" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,32 C240,80 480,0 720,24 C960,48 1200,88 1440,40 L1440,90 L0,90 Z" fill="var(--dark-bg)"></path>
+  </svg>
+</section>
+
+
+<script>
+function toggleMenu() {
+  var navLinks = document.getElementById('navLinks');
+  var hamburger = document.getElementById('hamburger');
+  var isActive = navLinks.classList.contains('active');
+  navLinks.classList.toggle('active', !isActive);
+  if (hamburger) hamburger.classList.toggle('active', !isActive);
+}
+
+function toggleDropdown(btn) {
+  // Only intercept tap-to-open on small screens; desktop uses CSS hover.
+  if (window.innerWidth > 768) return;
+  var parent = btn.parentElement;
+  var wasOpen = parent.classList.contains('open');
+  document.querySelectorAll('.dropdown.open').forEach(function(el) {
+    if (el !== parent) el.classList.remove('open');
+  });
+  parent.classList.toggle('open', !wasOpen);
+}
+
+document.addEventListener('click', function(e) {
+  if (!e.target.closest('.dropdown')) {
+    document.querySelectorAll('.dropdown.open').forEach(function(el) {
+      el.classList.remove('open');
+    });
+  }
+});
+
+var canvas = document.getElementById('particleCanvas');
+var ctx = canvas.getContext('2d');
+var particles = [];
+
+function resizeCanvas() {
+  canvas.width = canvas.parentElement.offsetWidth;
+  canvas.height = canvas.parentElement.offsetHeight;
+}
+
+function createParticles() {
+  particles = [];
+  var count = Math.floor((canvas.width * canvas.height) / 13000);
+  for (var i = 0; i < count; i++) {
+    particles.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      vx: (Math.random() - 0.5) * 0.3,
+      vy: (Math.random() - 0.5) * 0.3,
+      size: Math.random() * 1.8 + 0.4,
+      opacity: Math.random() * 0.6 + 0.1,
+      twinkleSpeed: Math.random() * 0.02 + 0.005,
+      twinklePhase: Math.random() * Math.PI * 2
+    });
+  }
+}
+
+function drawParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  for (var i = 0; i < particles.length; i++) {
+    var p = particles[i];
+    p.x += p.vx;
+    p.y += p.vy;
+    p.twinklePhase += p.twinkleSpeed;
+
+    if (p.x < 0) p.x = canvas.width;
+    if (p.x > canvas.width) p.x = 0;
+    if (p.y < 0) p.y = canvas.height;
+    if (p.y > canvas.height) p.y = 0;
+
+    var twinkle = (Math.sin(p.twinklePhase) + 1) / 2;
+    var alpha = p.opacity * (0.5 + twinkle * 0.5);
+
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fillStyle = 'rgba(34, 211, 238, ' + alpha + ')';
+    ctx.fill();
+
+    for (var j = i + 1; j < particles.length; j++) {
+      var dx = particles[j].x - p.x;
+      var dy = particles[j].y - p.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 120) {
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = 'rgba(37, 99, 235, ' + (0.10 * (1 - dist / 120)) + ')';
+        ctx.lineWidth = 0.5;
+        ctx.stroke();
+      }
+    }
+  }
+
+  requestAnimationFrame(drawParticles);
+}
+
+resizeCanvas();
+createParticles();
+drawParticles();
+
+window.addEventListener('resize', function() {
+  resizeCanvas();
+  createParticles();
+});
+
+window.addEventListener('scroll', function() {
+  var navbar = document.querySelector('.navbar');
+  if (window.scrollY > 20) {
+    navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.35)';
+  } else {
+    navbar.style.boxShadow = 'none';
+  }
+});
+
+// Mouse-follow glow
+(function () {
+  var hero = document.getElementById('hero');
+  var glow = document.getElementById('mouseGlow');
+  if (!hero || !glow) return;
+  var raf = null;
+  hero.addEventListener('mousemove', function (e) {
+    var rect = hero.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+    if (raf) cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(function () {
+      glow.style.transform = 'translate(' + (x - 250) + 'px,' + (y - 250) + 'px)';
+      glow.style.opacity = '1';
+    });
+  });
+  hero.addEventListener('mouseleave', function () {
+    glow.style.opacity = '0';
+  });
+})();
+</script>
+
+</body>
+</html>
